@@ -1,46 +1,144 @@
-# Getting Started with Create React App
+# GorgoTube - Dashboard de Canais do YouTube
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Uma aplicação React/TypeScript para monitorar e rankear canais do YouTube com base em suas visualizações mensais, comparando com o mês anterior e distinguindo entre views de Shorts e vídeos normais.
 
-## Available Scripts
+## 🚀 Funcionalidades
 
-In the project directory, you can run:
+- **Dashboard Interativo**: Visualize estatísticas de canais em gráficos e rankings
+- **Comparação Mensal**: Compare views do mês atual com o anterior
+- **Distinção de Conteúdo**: Separa views de Shorts e vídeos normais
+- **Gerenciamento de Canais**: Adicione e remova canais facilmente
+- **Persistência Local**: Dados salvos no localStorage do navegador
+- **Design Moderno**: Interface minimalista e intuitiva
 
-### `yarn start`
+## 🛠️ Tecnologias Utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **React 19** com TypeScript
+- **Material-UI (MUI)** para componentes de interface
+- **MUI X Charts** para gráficos interativos
+- **Axios** para requisições HTTP
+- **date-fns** para manipulação de datas
+- **YouTube Data API v3** para dados dos canais
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📋 Pré-requisitos
 
-### `yarn test`
+- Node.js (versão 16 ou superior)
+- Yarn
+- Chave da API do YouTube Data API v3
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🔧 Configuração
 
-### `yarn build`
+### 1. Instalação
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+# Clone o repositório
+git clone <url-do-repositorio>
+cd gorgotube
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Instale as dependências
+yarn install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 2. Configurar Variáveis de Ambiente
 
-### `yarn eject`
+1. Copie o arquivo de exemplo:
+```bash
+cp .env.example .env
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+2. Obtenha sua chave da API do YouTube:
+   - Acesse o [Google Cloud Console](https://console.cloud.google.com/)
+   - Crie um novo projeto ou selecione um existente
+   - Ative a **YouTube Data API v3**
+   - Crie credenciais (API Key)
+   - Configure as restrições da API key (opcional, mas recomendado)
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+3. Edite o arquivo `.env` e substitua `your_youtube_api_key_here` pela sua chave:
+```bash
+REACT_APP_YOUTUBE_API_KEY=sua_chave_da_api_aqui
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### 3. Executar a Aplicação
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+```bash
+# Inicie o servidor de desenvolvimento
+yarn start
+```
 
-## Learn More
+A aplicação estará disponível em `http://localhost:3000`
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📱 Como Usar
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 1. Configurar API Key
+- Configure sua chave da API do YouTube no arquivo `.env` (veja seção de instalação)
+- A aplicação carregará automaticamente a chave das variáveis de ambiente
+- Como alternativa, você pode configurar a chave diretamente na interface (aba "Gerenciar Canais")
+
+### 2. Adicionar Canais
+- Vá para a aba "Gerenciar Canais"
+- Use a busca para encontrar canais do YouTube
+- Clique em "Adicionar" para incluir o canal na sua lista
+
+### 3. Gerar Estatísticas
+- Clique no botão "Gerar Estatísticas" no topo da página
+- Aguarde o processamento (pode levar alguns minutos dependendo do número de canais)
+- As estatísticas serão exibidas no Dashboard
+
+### 4. Visualizar Dashboard
+- **Cards de Resumo**: Totais de views, distribuição entre Shorts e vídeos normais
+- **Gráfico de Barras**: Top 10 canais com breakdown de views
+- **Gráfico de Pizza**: Distribuição geral entre Shorts e vídeos normais
+- **Ranking Detalhado**: Lista completa com crescimento percentual
+
+## 📊 Métricas Disponíveis
+
+- **Views do Mês Atual**: Total de visualizações dos vídeos publicados no mês atual
+- **Views do Mês Anterior**: Total de visualizações dos vídeos publicados no mês anterior
+- **Views de Shorts**: Visualizações de vídeos com duração ≤ 60 segundos
+- **Views de Vídeos Normais**: Visualizações de vídeos com duração > 60 segundos
+- **Crescimento**: Diferença percentual entre mês atual e anterior
+
+## 💾 Armazenamento de Dados
+
+Os dados são armazenados localmente no navegador usando `localStorage`:
+- **Canais adicionados**: Lista de canais monitorados
+- **Estatísticas**: Dados mais recentes de cada canal
+- **Histórico**: Histórico de estatísticas para análise temporal
+
+## 🔒 Limitações da API
+
+- **Quota diária**: 10.000 unidades por dia (gratuito)
+- **Rate limiting**: Máximo de 100 requisições por 100 segundos
+- **Dados históricos**: A API não fornece dados históricos detalhados
+
+## 🚀 Scripts Disponíveis
+
+```bash
+# Desenvolvimento
+yarn start
+
+# Build para produção
+yarn build
+
+# Testes
+yarn test
+
+# Ejetar configuração (irreversível)
+yarn eject
+```
+
+## 🤝 Contribuição
+
+1. Faça um fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
+
+## ⚠️ Aviso Legal
+
+Este projeto é apenas para fins educacionais e de demonstração. Certifique-se de seguir os termos de serviço do YouTube e as políticas da API ao usar esta aplicação.

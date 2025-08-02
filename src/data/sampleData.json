@@ -1,0 +1,114 @@
+{
+  "channels": [
+    {
+      "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+      "name": "MrBeast",
+      "customUrl": "@MrBeast",
+      "thumbnailUrl": "https://yt3.ggpht.com/ytc/AIdro_mNKKWIVhFnAGwVFmThumbNail",
+      "subscriberCount": 200000000,
+      "videoCount": 741,
+      "viewCount": 50000000000,
+      "addedAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": "UCq-Fj5jknLsUf-MWSy4_brA",
+      "name": "T-Series",
+      "customUrl": "@TSeries",
+      "thumbnailUrl": "https://yt3.ggpht.com/ytc/AIdro_mNKKWIVhFnAGwVFmThumbNail2",
+      "subscriberCount": 245000000,
+      "videoCount": 20000,
+      "viewCount": 240000000000,
+      "addedAt": "2024-01-15T11:00:00.000Z"
+    }
+  ],
+  "channelStats": [
+    {
+      "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+      "channelName": "MrBeast",
+      "currentMonthViews": 150000000,
+      "previousMonthViews": 120000000,
+      "shortsViews": 45000000,
+      "regularViews": 105000000,
+      "viewsGrowth": 30000000,
+      "viewsGrowthPercentage": 25.0,
+      "last12MonthsStats": [
+        {"month": "2023-02", "views": 80000000, "shortsViews": 20000000, "regularViews": 60000000, "videoCount": 4, "shortsCount": 8},
+        {"month": "2023-03", "views": 90000000, "shortsViews": 25000000, "regularViews": 65000000, "videoCount": 5, "shortsCount": 10},
+        {"month": "2023-04", "views": 95000000, "shortsViews": 28000000, "regularViews": 67000000, "videoCount": 4, "shortsCount": 12},
+        {"month": "2023-05", "views": 110000000, "shortsViews": 35000000, "regularViews": 75000000, "videoCount": 6, "shortsCount": 15},
+        {"month": "2023-06", "views": 125000000, "shortsViews": 40000000, "regularViews": 85000000, "videoCount": 5, "shortsCount": 18},
+        {"month": "2023-07", "views": 140000000, "shortsViews": 45000000, "regularViews": 95000000, "videoCount": 7, "shortsCount": 20},
+        {"month": "2023-08", "views": 135000000, "shortsViews": 42000000, "regularViews": 93000000, "videoCount": 6, "shortsCount": 19},
+        {"month": "2023-09", "views": 130000000, "shortsViews": 38000000, "regularViews": 92000000, "videoCount": 5, "shortsCount": 16},
+        {"month": "2023-10", "views": 145000000, "shortsViews": 48000000, "regularViews": 97000000, "videoCount": 8, "shortsCount": 22},
+        {"month": "2023-11", "views": 160000000, "shortsViews": 52000000, "regularViews": 108000000, "videoCount": 7, "shortsCount": 25},
+        {"month": "2023-12", "views": 120000000, "shortsViews": 36000000, "regularViews": 84000000, "videoCount": 4, "shortsCount": 15},
+        {"month": "2024-01", "views": 150000000, "shortsViews": 45000000, "regularViews": 105000000, "videoCount": 6, "shortsCount": 20}
+      ],
+
+      "totalViewsLast12Months": 1480000000,
+      "bestMonth": {"month": "2023-11", "views": 160000000, "shortsViews": 52000000, "regularViews": 108000000, "videoCount": 7, "shortsCount": 25},
+      "worstMonth": {"month": "2023-02", "views": 80000000, "shortsViews": 20000000, "regularViews": 60000000, "videoCount": 4, "shortsCount": 8},
+      "lastUpdated": "2024-01-20T15:30:00.000Z"
+    },
+    {
+      "channelId": "UCq-Fj5jknLsUf-MWSy4_brA",
+      "channelName": "T-Series",
+      "currentMonthViews": 200000000,
+      "previousMonthViews": 180000000,
+      "shortsViews": 80000000,
+      "regularViews": 120000000,
+      "viewsGrowth": 20000000,
+      "viewsGrowthPercentage": 11.1,
+      "last12MonthsStats": [
+        {"month": "2023-02", "views": 170000000, "shortsViews": 60000000, "regularViews": 110000000, "videoCount": 50, "shortsCount": 80},
+        {"month": "2023-03", "views": 175000000, "shortsViews": 65000000, "regularViews": 110000000, "videoCount": 52, "shortsCount": 85},
+        {"month": "2023-04", "views": 180000000, "shortsViews": 70000000, "regularViews": 110000000, "videoCount": 48, "shortsCount": 90},
+        {"month": "2023-05", "views": 185000000, "shortsViews": 72000000, "regularViews": 113000000, "videoCount": 55, "shortsCount": 95},
+        {"month": "2023-06", "views": 190000000, "shortsViews": 75000000, "regularViews": 115000000, "videoCount": 60, "shortsCount": 100},
+        {"month": "2023-07", "views": 195000000, "shortsViews": 78000000, "regularViews": 117000000, "videoCount": 58, "shortsCount": 105},
+        {"month": "2023-08", "views": 188000000, "shortsViews": 76000000, "regularViews": 112000000, "videoCount": 54, "shortsCount": 98},
+        {"month": "2023-09", "views": 192000000, "shortsViews": 77000000, "regularViews": 115000000, "videoCount": 56, "shortsCount": 102},
+        {"month": "2023-10", "views": 198000000, "shortsViews": 79000000, "regularViews": 119000000, "videoCount": 62, "shortsCount": 108},
+        {"month": "2023-11", "views": 205000000, "shortsViews": 82000000, "regularViews": 123000000, "videoCount": 65, "shortsCount": 115},
+        {"month": "2023-12", "views": 180000000, "shortsViews": 72000000, "regularViews": 108000000, "videoCount": 45, "shortsCount": 85},
+        {"month": "2024-01", "views": 200000000, "shortsViews": 80000000, "regularViews": 120000000, "videoCount": 58, "shortsCount": 110}
+      ],
+
+      "totalViewsLast12Months": 2258000000,
+      "bestMonth": {"month": "2023-11", "views": 205000000, "shortsViews": 82000000, "regularViews": 123000000, "videoCount": 65, "shortsCount": 115},
+      "worstMonth": {"month": "2023-02", "views": 170000000, "shortsViews": 60000000, "regularViews": 110000000, "videoCount": 50, "shortsCount": 80},
+      "lastUpdated": "2024-01-20T15:30:00.000Z"
+    }
+  ],
+  "history": [
+    {
+      "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+      "stats": [
+        {
+          "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+          "channelName": "MrBeast",
+          "currentMonthViews": 120000000,
+          "previousMonthViews": 100000000,
+          "shortsViews": 36000000,
+          "regularViews": 84000000,
+          "viewsGrowth": 20000000,
+          "viewsGrowthPercentage": 20.0,
+          "lastUpdated": "2024-01-01T12:00:00.000Z"
+        },
+        {
+          "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+          "channelName": "MrBeast",
+          "currentMonthViews": 150000000,
+          "previousMonthViews": 120000000,
+          "shortsViews": 45000000,
+          "regularViews": 105000000,
+          "viewsGrowth": 30000000,
+          "viewsGrowthPercentage": 25.0,
+          "lastUpdated": "2024-01-20T15:30:00.000Z"
+        }
+      ]
+    }
+  ],
+  "lastGenerated": "2024-01-20T15:30:00.000Z"
+}
